@@ -1,0 +1,14 @@
+FARM_MAP_V1
+name DefaultFarm
+field 40 40 2
+tractor_spawn 0 0 0 0
+combine_spawn 8 0 0 0
+tractor_model assets/tractor.glb
+combine_model builtin
+cultivator_enabled 1
+cultivator_spawn -0.544959128 0 3.59673023 0
+cultivator_model assets/cultivator.glb
+cultivator_width_tiles 3
+starting_vehicle Tractor
+starting_tool Work
+starting_harvested_count 0
